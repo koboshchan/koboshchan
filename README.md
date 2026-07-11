@@ -1,6 +1,6 @@
 # koboshchan
 
-A highschool student that like coding.
+A student that likes coding.
 
 Kobosh Joei Truth co-founder: since 2023
 
